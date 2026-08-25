@@ -11,19 +11,22 @@
     "format": "prettier --write src/"
   },
   "dependencies": {
+    "@primeuix/themes": "^3.0.0",
     "@primevue/themes": "^4.0.4",
     "bootstrap": "^5.3.3",
-    "primevue": "^4.0.4",
-    "vue": "^3.4.29"
+    "primevue": "^4.5.5",
+    "vue": "^3.4.29",
+    "vue-router": "^5.2.0"
   },
   "devDependencies": {
     "@rushstack/eslint-patch": "^1.8.0",
-    "@vitejs/plugin-vue": "^5.0.5",
-    "@vue/eslint-config-prettier": "^9.0.0",
-    "eslint": "^8.57.0",
-    "eslint-plugin-vue": "^9.23.0",
+    "@vitejs/plugin-vue": "^6.0.8",
+    "@vue/eslint-config-prettier": "^10.2.0",
+    "eslint": "^10.9.0",
+    "eslint-plugin-vue": "^10.10.0",
     "prettier": "^3.2.5",
-    "vite": "^5.3.1",
-    "vite-plugin-vue-devtools": "^7.3.1"
+    "vite": "^8.2.2",
+    "vite-plugin-vue-devtools": "^8.2.1",
+    "vue-eslint-parser": "^10.4.1"
   }
 }
